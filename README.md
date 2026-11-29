@@ -29,6 +29,8 @@ npx pawtest https://your-site.com --full --apply-scaffolds ./public
 ```
 https://github.com/user-attachments/assets/6c8a2bf0-de7a-4bd6-a740-a8e70f22d787
 
+[![pawtest MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/waterdolphinkiller/pawtest/badges/card.svg)](https://glama.ai/mcp/servers/waterdolphinkiller/pawte
+
 ## What PawTest v3.1 Audits (4×4 Optical Cat Matrix)
 - **Squad A · Human UX**: `A1 Marmalade` (form fuzzing/XSS), `A2 Zoomies` (3G & click idempotency), `A3 Mochi` (375px–4K responsive & CTA occlusion), `A4 Pixel` (404s, broken images, console errors)
 - **Squad B · Perf / WCAG / SEO**: `B1 Naps` (Core Web Vitals LCP/CLS/INP), `B2 Shadow` (WCAG 2.2 contrast & focus traps), `B3 Scout` (SEO/canonical/OG), `B4 Chaos` (offline & cookie-clear recovery)
