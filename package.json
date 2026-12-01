@@ -19,7 +19,7 @@
   "scripts": {
     "start": "node ./bin/pawtest.mjs",
     "mcp": "node ./src/mcp/server.js",
-    "test": "node --test test/unit.test.mjs test/e2e.test.mjs test/sota-pillars.test.mjs test/v24-dx-upgrades.test.mjs test/v30-performance-enterprise.test.mjs test/v31-breakthroughs.test.mjs",
+    "test": "node --test test/site-audit.test.mjs test/unit.test.mjs test/e2e.test.mjs test/sota-pillars.test.mjs test/v24-dx-upgrades.test.mjs test/v30-performance-enterprise.test.mjs test/v31-breakthroughs.test.mjs",
     "test:unit": "node --test test/unit.test.mjs",
     "test:e2e": "node --test test/e2e.test.mjs",
     "verify:mcp": "node ./scripts/verify-mcp-e2e.mjs",
