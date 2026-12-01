@@ -425,7 +425,7 @@ export async function runAudit(options) {
 }
 
 
-async function discoverSameOriginLinks(entryUrl, limit, extraHeaders = null) {
+export async function discoverSameOriginLinks(entryUrl, limit, extraHeaders = null) {
   const discovered = [entryUrl];
   const seen = new Set([entryUrl]);
   try {

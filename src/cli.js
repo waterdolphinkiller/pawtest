@@ -9,6 +9,8 @@ PawTest v3.1.1 — 16 Pure-Code Optical Cat QA Agents (Human UX x AI Agent Readi
 Usage:
   pawtest <url> [options]
   pawtest diff <urlA> <urlB> [--full] [--share-card] [--out <dir>]
+  pawtest site <url> [--max-pages 25] [--per-template 2] [--fail-below <score>] [--out <dir>]
+                           Whole-site audit from sitemap.xml: issues ranked by pages affected
 
 Options:
   --full                   Run all 16 cats (default: 8 fast cats)
@@ -162,6 +164,28 @@ export async function main(argv = process.argv.slice(2)) {
     if (diffOpts.json) console.log(JSON.stringify(diff, null, 2));
     else console.log(`PawTest Diff complete! Winner: ${diff.winner} | Report: ${written.mdPath}`);
     return 0;
+  }
+
+  if (argv[0] === 'site') {
+    const { runSiteAudit, writeSiteReport } = await import('./engine/site-audit.js');
+    const flag = (name, def) => { const i = argv.indexOf(name); return i !== -1 && argv[i + 1] ? argv[i + 1] : def; };
+    const target = argv[1];
+    if (!target || target.startsWith('--')) {
+      console.error('Usage: pawtest site <url> [--max-pages 25] [--per-template 2] [--full] [--out dir] [--fail-below score] [--json]');
+      return 1;
+    }
+    const json = argv.includes('--json');
+    const report = await runSiteAudit({
+      url: target, full: argv.includes('--full'), maxPages: Number(flag('--max-pages', 25)), perTemplate: Number(flag('--per-template', 2)),
+      timeoutMs: Number(flag('--timeout', 8000)), allowPrivateIp: argv.includes('--allow-private-ip'), blockLocalhost: argv.includes('--block-localhost'),
+      onPage: json ? null : (p) => console.log(`  [${p.index}/${p.total}] ${p.error ? 'ERROR ' + p.error : `human ${p.human} · agent ${p.agent}`}  ${p.url}`),
+    });
+    const written = writeSiteReport(report, path.resolve(flag('--out', './pawtest-site-report')));
+    if (json) console.log(JSON.stringify(report, null, 2));
+    else console.log(`
+Site: human ${report.scores.human} · agent ${report.scores.agent} · ${report.discovery.audited}/${report.discovery.discovered} pages · report: ${written.html}`);
+    const floor = Number(flag('--fail-below', NaN));
+    return Number.isFinite(floor) && (report.scores.human < floor || report.scores.agent < floor) ? 2 : 0;
   }
 
   if (opts.help) {
