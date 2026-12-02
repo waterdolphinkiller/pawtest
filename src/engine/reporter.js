@@ -67,7 +67,7 @@ export function generateFixPrompt(report) {
     lines.push(`   - **Finding**: ${f.detail}`);
     if (repro) lines.push(`   - **Reproduce**: \`${repro}\``);
     lines.push(`   - **Fix**: ${f.fixHint}`);
-    lines.push(`   - **Verify**: \`npx pawtest ${report.targetUrl} --cat ${f.catId}\``);
+    lines.push(`   - **Verify**: \`npx github:waterdolphinkiller/pawtest ${report.targetUrl} --cat ${f.catId}\``);
   });
 
   const findingIds = new Set(allFindings.map((f) => f.id));
@@ -121,7 +121,7 @@ export function generateFixPrompt(report) {
     '',
     `## Re-verification Command`,
     `After applying fixes, re-run only the failed cats via MCP (\`pawtest_cat\`) or CLI:`,
-    `\`npx pawtest ${report.targetUrl} --cat ${[...new Set(allFindings.map((f) => f.catId))].join(',')}\``
+    `\`npx github:waterdolphinkiller/pawtest ${report.targetUrl} --cat ${[...new Set(allFindings.map((f) => f.catId))].join(',')}\``
   );
 
   return lines.join('\n');

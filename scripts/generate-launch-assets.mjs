@@ -60,7 +60,7 @@ p{margin-top:18px;font-size:24px;color:#cfc5bb;line-height:1.45}
   </div>
 </div>
 <div class="bot">
-  <div class="cmd">$ npx pawtest https://your-site.com --viral</div>
+  <div class="cmd">$ npx github:waterdolphinkiller/pawtest https://your-site.com --viral</div>
   <div class="pills"><div class="p">16 Crystal Cats</div><div class="p">MCP 3-Tool</div><div class="p">Zero Upload</div></div>
 </div>
 </body></html>`;
@@ -98,7 +98,7 @@ async function generateCoverAndHero() {
       const frameHtml = `<!doctype html><html><body style="margin:0;width:960px;height:540px;background:#0f0d0c;color:#faf6f1;font-family:-apple-system,sans-serif;display:flex;flex-direction:column;justify-content:space-between;padding:42px 50px;box-sizing:border-box">
         <div style="display:flex;justify-content:space-between;align-items:center">
           <div style="font-size:24px;font-weight:900;color:#f59e0b">PawTest Live 16-Cat QA</div>
-          <div style="font-family:monospace;font-size:17px;color:#a8a29e">npx pawtest https://pawtest.dev --full</div>
+          <div style="font-family:monospace;font-size:17px;color:#a8a29e">npx github:waterdolphinkiller/pawtest https://pawtest.dev --full</div>
         </div>
         <div style="background:#1b1715;border:2px solid ${color};border-radius:22px;padding:34px 38px">
           <div style="font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:${color};font-weight:800">ACTIVE OPTICAL PROBE (${i + 1}/10)</div>

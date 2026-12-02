@@ -27,7 +27,7 @@ Drop this into your project root `.mcp.json` (Claude Code) or `~/.cursor/mcp.jso
   "mcpServers": {
     "pawtest": {
       "command": "npx",
-      "args": ["-y", "pawtest", "--mcp"]
+      "args": ["-y", "github:waterdolphinkiller/pawtest", "--mcp"]
     }
   }
 }
@@ -44,7 +44,7 @@ Verification prompt inside Claude Code / Cursor:
 
 ## 4. Video Recording Shot-List (Optional Live Screen Capture)
 - **25s 16:9 Landscape (X / YouTube / Dev.to)**:
-  - `0:00–0:05`: Run `npx pawtest https://demo-site.com --full --stage` in terminal
+  - `0:00–0:05`: Run `npx github:waterdolphinkiller/pawtest https://demo-site.com --full --stage` in terminal
   - `0:05–0:13`: Show live 16-cat WebGL2 optical stage reacting in real time
   - `0:13–0:19`: Show generated 1200×630 PNG scorecard (`Human UX` vs `AI Agent Readiness`) + 5s red-box failure GIF
   - `0:19–0:25`: Show Claude Code calling `pawtest_fix_prompt` and re-running `pawtest_cat` to turn green
@@ -58,7 +58,7 @@ Verification prompt inside Claude Code / Cursor:
 - **Body**:
   > We built PawTest, a zero-dependency Node.js CLI + 3-tool MCP Server that audits any web app on two axes: **Human UX (0–100)** and **AI Agent Readiness (0–100)** with $0 LLM API cost.
   >
-  > Run `npx pawtest <url>` (8 fast cats in seconds) or `--full` (all 16 cats) to check form fuzzing, 3G click idempotency, WCAG 2.2 contrast & focus traps, leaked client secrets, Markdown Token-Tax, W3C WebMCP (`document.modelContext`), Indirect Prompt Injection (including Unicode Tag smuggling & Shadow DOM), destructive confirmation gates, UCP/ACP, and RFC 9421 Web Bot Auth.
+  > Run `npx github:waterdolphinkiller/pawtest <url>` (8 fast cats in seconds) or `--full` (all 16 cats) to check form fuzzing, 3G click idempotency, WCAG 2.2 contrast & focus traps, leaked client secrets, Markdown Token-Tax, W3C WebMCP (`document.modelContext`), Indirect Prompt Injection (including Unicode Tag smuggling & Shadow DOM), destructive confirmation gates, UCP/ACP, and RFC 9421 Web Bot Auth.
   >
   > Everything runs locally via raw CDP with zero cloud uploads and outputs a 1200×630 PNG scorecard, 5s failure GIF, and `fix-prompt.md` for Claude Code / Cursor.
 

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 /**
- * Community Flywheel Scaffolder: `npx pawtest --init-cat <name>`
+ * Community Flywheel Scaffolder: `npx github:waterdolphinkiller/pawtest --init-cat <name>`
  * Generates a clean <80-line QA cat plugin ready for immediate testing & PR contribution.
  */
 export function scaffoldNewCat(rawName, targetDir = path.resolve('src/cats')) {
@@ -28,7 +28,7 @@ export function scaffoldNewCat(rawName, targetDir = path.resolve('src/cats')) {
 
   const content = `/**
  * Custom Cat · ${displayName} — Domain-Specific Deterministic QA Agent.
- * Generated via \`npx pawtest --init-cat ${id}\`
+ * Generated via \`npx github:waterdolphinkiller/pawtest --init-cat ${id}\`
  */
 
 export const meta = {

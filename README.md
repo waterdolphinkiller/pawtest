@@ -7,25 +7,25 @@ Zero runtime npm dependencies (96.8 KB tarball) — requires only Node.js 18+ an
 
 ```bash
 # 1. Fast Mode (8 core Human + AI Agent cats in ~2-3s)
-npx pawtest localhost:3000
+npx github:waterdolphinkiller/pawtest localhost:3000
 
 # 2. All-in-One Viral Launch Bundle (16 cats + 1200x630 PNG + 5s GIF + README SVG Badges)
-npx pawtest https://your-site.com --viral
+npx github:waterdolphinkiller/pawtest https://your-site.com --viral
 
 # 3. Head-to-Head Competitor PK Mode (side-by-side scores + 1200x630 PK card)
-npx pawtest diff https://your-site.com https://competitor.com --share-card
+npx github:waterdolphinkiller/pawtest diff https://your-site.com https://competitor.com --share-card
 
 # 4. Live Route-A Faceted Crystal Origami 3D Stage (16 pure-code WebGL2 cats)
-npx pawtest https://your-site.com --full --stage
+npx github:waterdolphinkiller/pawtest https://your-site.com --full --stage
 
 # 5. Enterprise CI + GitHub Security (SARIF 2.1.0) + Site Presets
-npx pawtest https://your-site.com --full --preset saas --sarif
+npx github:waterdolphinkiller/pawtest https://your-site.com --full --preset saas --sarif
 
 # 6. Local Dev Hot-Reload (re-runs only failing/warning cats on file change)
-npx pawtest http://localhost:3000 --watch ./src
+npx github:waterdolphinkiller/pawtest http://localhost:3000 --watch ./src
 
 # 7. Auto-Scaffold Ready-to-Commit Fixes (llms.txt, robots.txt, /.well-known/ucp, agent-card.json, form-aware WebMCP)
-npx pawtest https://your-site.com --full --apply-scaffolds ./public
+npx github:waterdolphinkiller/pawtest https://your-site.com --full --apply-scaffolds ./public
 ```
 https://github.com/user-attachments/assets/6c8a2bf0-de7a-4bd6-a740-a8e70f22d787
 
@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/6c8a2bf0-de7a-4bd6-a740-a8e70f22d787
 ## Standout v3.1 Capabilities
 - **Shared Read-Only Page Pool**: 9 read-only cats share a single rendered tab + cached AXTree (cutting `--full` page loads by >50% to ~5.7s).
 - **Compound Risk Chains & Agent Funnel Survival Rate**: Correlates cross-cat gaps into prioritized remediation chains and estimates 4-stage AI shopping/browsing funnel survival %.
-- **3-Tool Lean MCP Server (`npx pawtest --mcp`)**: Plugs directly into Claude Code & Cursor (`pawtest_audit`, `pawtest_cat`, `pawtest_fix_prompt`) with `preset`, `headers`, and `applyScaffoldsDir` support.
+- **3-Tool Lean MCP Server (`npx github:waterdolphinkiller/pawtest --mcp`)**: Plugs directly into Claude Code & Cursor (`pawtest_audit`, `pawtest_cat`, `pawtest_fix_prompt`) with `preset`, `headers`, and `applyScaffoldsDir` support.
 - **Authenticated & Multi-Step Audits**: Repeatable `--header "Authorization: Bearer ..."` (auto-redacted in all reports), `--storage-state`, `--save-storage`, and `--flow <flow.json>` with terminal DOM/AXTree verification.
 
 ## MCP Setup (Claude Code / Cursor)
@@ -50,14 +50,14 @@ https://github.com/user-attachments/assets/6c8a2bf0-de7a-4bd6-a740-a8e70f22d787
   "mcpServers": {
     "pawtest": {
       "command": "npx",
-      "args": ["-y", "pawtest", "--mcp"]
+      "args": ["-y", "github:waterdolphinkiller/pawtest", "--mcp"]
     }
   }
 }
 ```
 
 ## Contributing & License
-Run `npx pawtest --init-cat <name>` to scaffold Cat #17 (see `CONTRIBUTING_A_CAT.md`). MIT Licensed.
+Run `npx github:waterdolphinkiller/pawtest --init-cat <name>` to scaffold Cat #17 (see `CONTRIBUTING_A_CAT.md`). MIT Licensed.
 
 
 ## 2026 Real-World Benchmark (Top 20 Sites)

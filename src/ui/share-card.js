@@ -179,7 +179,7 @@ export function buildShareCardHtml(report) {
     <div class="pills">${pills}</div>
 
     <div class="foot">
-      <span>npx pawtest ${escapeHtml(host)} · $0 API Cost · Read-Only Sandbox</span>
+      <span>npx github:waterdolphinkiller/pawtest ${escapeHtml(host)} · $0 API Cost · Read-Only Sandbox</span>
       <span>${(report.durationMs / 1000).toFixed(2)}s · ${report.cats.length} cats · ${report.sandbox.redactionsApplied} redactions</span>
     </div>
   </div>

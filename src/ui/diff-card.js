@@ -45,7 +45,7 @@ export async function generateDiffCardPng(diff, outputPath, opts = {}) {
       </div>
     </div>
     <div class="foot">
-      <span>$ npx pawtest diff ${esc(hostA)} ${esc(hostB)}</span>
+      <span>$ npx github:waterdolphinkiller/pawtest diff ${esc(hostA)} ${esc(hostB)}</span>
       <span>16 Pure-Code Optical Cats · $0 LLM API Cost</span>
     </div>
   </body></html>`;

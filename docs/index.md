@@ -3,7 +3,7 @@
 Audit any web app for **Human UX (0–100)** and **AI Agent Readiness (0–100)** in one zero-config command with $0 LLM API cost.
 
 ```bash
-npx pawtest https://your-site.com --full --share-card --gif
+npx github:waterdolphinkiller/pawtest https://your-site.com --full --share-card --gif
 ```
 
 ## Highlights

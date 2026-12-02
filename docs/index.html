@@ -74,7 +74,7 @@
             "name": "How do I connect PawTest to Claude Code or Cursor?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Run npx pawtest --mcp or register it in your MCP config. It exposes three lean tools (pawtest_audit, pawtest_cat, and pawtest_fix_prompt) so your coding agent can audit localhost, apply generated scaffolds, and re-verify fixes automatically."
+              "text": "Run npx github:waterdolphinkiller/pawtest --mcp or register it in your MCP config. It exposes three lean tools (pawtest_audit, pawtest_cat, and pawtest_fix_prompt) so your coding agent can audit localhost, apply generated scaffolds, and re-verify fixes automatically."
             }
           },
           {
@@ -82,7 +82,7 @@
             "name": "How can I check if my website accidentally blocks AI shopping or search agents?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Run npx pawtest https://your-site.com --full. PawTest evaluates RFC 9309 tiered crawler rules, Cloudflare Content-Signal, 7 /.well-known/ agent manifests, and fingerprints 7 major WAFs (Cloudflare, DataDome, Akamai, PerimeterX/HUMAN, AWS WAF, and Anubis PoW)."
+              "text": "Run npx github:waterdolphinkiller/pawtest https://your-site.com --full. PawTest evaluates RFC 9309 tiered crawler rules, Cloudflare Content-Signal, 7 /.well-known/ agent manifests, and fingerprints 7 major WAFs (Cloudflare, DataDome, Akamai, PerimeterX/HUMAN, AWS WAF, and Anubis PoW)."
             }
           }
         ]
@@ -736,7 +736,7 @@
               </div>
               <div class="console-body">
                 <div class="cmd-row">
-                  <div class="cmd-code" id="hero-cmd"><span class="cmd-prompt">$</span>npx pawtest https://your-site.com --full --share-card --gif</div>
+                  <div class="cmd-code" id="hero-cmd"><span class="cmd-prompt">$</span>npx github:waterdolphinkiller/pawtest https://your-site.com --full --share-card --gif</div>
                   <button type="button" class="copy-btn" id="copy-cmd-btn" aria-label="Copy command">Copy</button>
                 </div>
                 <div class="mode-caption">
@@ -1029,7 +1029,7 @@
 
               <!-- Footer strip -->
               <line x1="64" y1="538" x2="1136" y2="538" stroke="#d6b87a" stroke-opacity="0.16"/>
-              <text x="64" y="574" fill="#d6b87a" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14">$ npx pawtest https://waterdolphinkiller.github.io/pawtest/ --full</text>
+              <text x="64" y="574" fill="#d6b87a" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14">$ npx github:waterdolphinkiller/pawtest https://waterdolphinkiller.github.io/pawtest/ --full</text>
               <text x="1136" y="574" text-anchor="end" fill="#9e9588" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">96.8 KB · $0 LLM API COST · READ-ONLY TAB POOL</text>
             </svg>
           </div>
@@ -1107,11 +1107,11 @@
           </details>
           <details class="faq-item">
             <summary><span>How do I connect PawTest to Claude Code or Cursor via MCP?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <p>Run <code>npx pawtest --mcp</code> or add it to your MCP server config. It exposes three lean tools (<code>pawtest_audit</code>, <code>pawtest_cat</code>, and <code>pawtest_fix_prompt</code>) so your AI coding assistant can audit localhost, generate ready-to-commit scaffolds, and re-verify fixes automatically.</p>
+            <p>Run <code>npx github:waterdolphinkiller/pawtest --mcp</code> or add it to your MCP server config. It exposes three lean tools (<code>pawtest_audit</code>, <code>pawtest_cat</code>, and <code>pawtest_fix_prompt</code>) so your AI coding assistant can audit localhost, generate ready-to-commit scaffolds, and re-verify fixes automatically.</p>
           </details>
           <details class="faq-item">
             <summary><span>How can I check if my site accidentally blocks AI shopping or search agents?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <p>Run <code>npx pawtest https://your-site.com --full</code>. PawTest evaluates RFC 9309 tiered crawler policies, Cloudflare <code>Content-Signal</code>, seven <code>/.well-known/</code> manifests (UCP, ACP, AP2, A2A, MCP, RFC 9421), and detects active anti-bot challenges.</p>
+            <p>Run <code>npx github:waterdolphinkiller/pawtest https://your-site.com --full</code>. PawTest evaluates RFC 9309 tiered crawler policies, Cloudflare <code>Content-Signal</code>, seven <code>/.well-known/</code> manifests (UCP, ACP, AP2, A2A, MCP, RFC 9421), and detects active anti-bot challenges.</p>
           </details>
         </div>
       </div>
@@ -1175,22 +1175,22 @@
     // 3. Hero Feature Switcher & Copy
     const MODES = {
       audit: {
-        cmd: 'npx pawtest https://your-site.com --full --share-card --gif',
+        cmd: 'npx github:waterdolphinkiller/pawtest https://your-site.com --full --share-card --gif',
         caption: 'Runs all 16 browser probes via a shared read-only tab pool (~5.7s) and exports a 1200×630 scorecard + pure-JS GIF.',
         tag: '$0 API Cost'
       },
       diff: {
-        cmd: 'npx pawtest diff https://vercel.com https://airbnb.com --share-card',
+        cmd: 'npx github:waterdolphinkiller/pawtest diff https://vercel.com https://airbnb.com --share-card',
         caption: 'Head-to-head dual-axis PK comparison across Human UX, AI Agent Readiness, Token-Tax, and WAF blocks.',
         tag: 'Viral PK Card'
       },
       mcp: {
-        cmd: 'npx pawtest --mcp',
+        cmd: 'npx github:waterdolphinkiller/pawtest --mcp',
         caption: 'Starts the lean 3-tool MCP server (pawtest_audit, pawtest_cat, pawtest_fix_prompt) for Claude Code & Cursor.',
         tag: 'Claude & Cursor'
       },
       scaffold: {
-        cmd: 'npx pawtest https://your-site.com --full --apply-scaffolds ./public',
+        cmd: 'npx github:waterdolphinkiller/pawtest https://your-site.com --full --apply-scaffolds ./public',
         caption: 'Auto-generates ready-to-commit llms.txt, robots.txt, /.well-known/ucp, agent-card.json & WebMCP snippets.',
         tag: 'Auto-Fix'
       }
@@ -1267,7 +1267,7 @@
       previewBtn.disabled = true;
       previewBtn.setAttribute('aria-busy', 'true');
       const val = (urlInput.value || 'https://waterdolphinkiller.github.io/pawtest/').trim();
-      statusEl.textContent = `Ready: npx pawtest ${val} --full --share-card --gif`;
+      statusEl.textContent = `Ready: npx github:waterdolphinkiller/pawtest ${val} --full --share-card --gif`;
       setTimeout(() => {
         busy = false;
         previewBtn.disabled = false;
