@@ -14,10 +14,10 @@ import { EventEmitter } from 'node:events';
 
 const CHROME_CANDIDATES = [
   process.env.PAWTEST_CHROME_PATH,
-  '/usr/bin/chromium',
-  '/usr/bin/chromium-browser',
   '/usr/bin/google-chrome',
   '/usr/bin/google-chrome-stable',
+  '/usr/bin/chromium',
+  '/usr/bin/chromium-browser',
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
   '/Applications/Chromium.app/Contents/MacOS/Chromium',
   '/usr/bin/microsoft-edge',
@@ -311,7 +311,16 @@ export class IsolatedBrowser {
 
     const wsEndpoint = await new Promise((resolve, reject) => {
       let stderrBuf = '';
+      const cleanupSpawnFailure = () => {
+        try { this.proc?.kill('SIGKILL'); } catch {}
+        this.proc = null;
+        if (this.userDataDir) {
+          try { fs.rmSync(this.userDataDir, { recursive: true, force: true }); } catch {}
+          this.userDataDir = null;
+        }
+      };
       const timer = setTimeout(() => {
+        cleanupSpawnFailure();
         reject(new Error(`Timed out launching Chromium (${this.chromePath}). stderr: ${stderrBuf.slice(-400)}`));
       }, 15000);
 
@@ -326,6 +335,7 @@ export class IsolatedBrowser {
 
       this.proc.on('exit', (code) => {
         clearTimeout(timer);
+        cleanupSpawnFailure();
         reject(new Error(`Chromium exited prematurely with code ${code}. stderr: ${stderrBuf.slice(-400)}`));
       });
     });
