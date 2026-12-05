@@ -72,7 +72,7 @@ runs:
 
     - name: Comment Dual-Axis Scorecard on PR
       if: inputs.comment-pr == 'true' && github.event_name == 'pull_request'
-      uses: actions/github-script@v7
+      uses: actions/github-script@v9
       with:
         script: |
           const fs = require('fs');
